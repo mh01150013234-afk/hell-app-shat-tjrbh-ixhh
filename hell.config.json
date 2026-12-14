@@ -1,13 +1,23 @@
 {
-  "appName": "تطبيق تجربة",
-  "accent": "#7C4DFF",
+  "appName": "شات تجربة",
+  "accent": "#2979FF",
   "logo": null,
   "modules": [
-    {"id": "login", "title": "تسجيل الدخول", "icon": "🔐"},
-    {"id": "chat", "title": "شات", "icon": "💬"},
-    {"id": "gallery", "title": "المعرض", "icon": "🖼️"},
-    {"id": "notifications", "title": "إشعارات", "icon": "🔔"},
-    {"id": "profile", "title": "الملف", "icon": "👤"}
+    {
+      "id": "setup",
+      "title": "ربط التطبيق",
+      "icon": "🔌"
+    },
+    {
+      "id": "chat",
+      "title": "شات",
+      "icon": "💬"
+    }
   ],
-  "settings": {}
+  "settings": {
+    "provisioning": {
+      "url": "https://hell-builder.vercel.app/api/provision",
+      "channel": "telegram"
+    }
+  }
 }
